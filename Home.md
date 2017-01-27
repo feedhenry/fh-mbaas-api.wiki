@@ -67,7 +67,7 @@ A DataSet Client is a configuration stored in the [Sync Client](#sync-client) & 
 It contains data such as:
 * the [Sync Frequency](#sync-frequency) of the [DataSet](#dataset) 
 * any query parameters to include when making calls to the [DataSet Backend](#dataset-backend)
-* the latest [Hash](#hash) of the [DataSet Records](#dataSet-record)
+* the latest [Hash](#hash) of the [DataSet Records](#dataset-record)
 * if a sync with the [DataSet Backend](#dataset-backend) is currently in progress
 
 ### DataSet Record
@@ -80,8 +80,8 @@ It contains:
 ### Hash
 
 There are 2 types of Hash used in the Sync Protocol:
-* hash of an individual [DataSet Record](#dataSet-record)
+* hash of an individual [DataSet Record](#dataset-record)
     * this is used to compare individual records to see if they are different
-* hash of all [DataSet Records](#dataSet-record) for a particular [DataSet Client](#dataset-client)
+* hash of all [DataSet Records](#dataset-record) for a particular [DataSet Client](#dataset-client)
     * this is used to compare a clients set of records with the servers without having to iterate over all records
 
